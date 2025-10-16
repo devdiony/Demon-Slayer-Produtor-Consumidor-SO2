@@ -1,0 +1,25 @@
+# Arquivos de cache e compilados do Python
+# Estes arquivos sao gerados automaticamente pelo Python e nao devem ser versionados.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Pasta de configuracao do PyCharm
+# Esta pasta contem as suas configuracoes pessoais do projeto e nao deve ser compartilhada.
+.idea/
+
+# Pastas de ambiente virtual (boa pratica para futuros projetos)
+# Contem uma copia completa do interpretador Python e bibliotecas.
+venv/
+env/
+.venv/
+Scripts/
+Include/
+
+# Arquivos de sistema operacional (Windows)
+Thumbs.db
+desktop.ini
+
+# Arquivos de log
+*.log
